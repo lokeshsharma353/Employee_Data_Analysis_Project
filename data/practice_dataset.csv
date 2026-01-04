@@ -1,0 +1,501 @@
+ID,Name,Age,Gender,Salary,Joining_Date,Department,Experience,Performance_Score,Left_Company
+1,charly,-5.0,FEMALE,31119.75,,it,4,,No
+2,Alice,50.0,Male,69262.51,09-26-2019,Finance,10,,Yes
+3,Alice,120.0,Mle,21135.36,02/05/2015,it,10,9.0,No
+4,charly,29.0,FEMALE,,,Hr,13,5.0,Yes
+5,Charlie,42.0,Male,66866.06,,it,13,,No
+6,Bob,40.0,Fmale,25630.33,02-03-2016,Hr,2,,Yes
+7,Bob,44.0,male,,05/01/2012,finance,7,,No
+8,Bob,32.0,FEMALE,31881.79,,Hr,5,6.0,Yes
+9,charly,32.0,Fmale,31752.62,08-14-2011,finance,11,2.0,No
+10,Alice,43.0,male,84921.03,12/11/2010,Hr,6,3.0,No
+11,charly,57.0,Male,94604.49,09-11-2012,Human Resources,17,1.0,No
+12,charly,45.0,FEMALE,78336.88,05-13-2014,finance,5,9.0,No
+13,bob,24.0,Female,,20/09/2013,IT,10,,Yes
+14,Alice,120.0,Female,116217.25,07-28-2011,Finance,4,2.0,Yes
+15,bob,23.0,Mle,57487.06,08-14-2015,HR,9,,Yes
+16,alice,45.0,Fmale,48571.21,2010-08-08,it,6,,Yes
+17,Alice,51.0,FEMALE,106859.91,2019-05-29,it,2,,Yes
+18,Alice,23.0,Fmale,42359.58,08-16-2018,it,1,5.0,Yes
+19,Alice,42.0,Male,116322.25,13/06/2014,finance,5,8.0,Yes
+20,Bob,54.0,Female,21215.45,,HR,9,,Yes
+21,Bob,33.0,Fmale,116987.88,20/01/2015,IT,6,,Yes
+22,bob,43.0,Mle,24315.99,15/03/2016,Hr,10,,No
+23,bob,46.0,FEMALE,,08-16-2017,finance,12,,Yes
+24,Alice,48.0,Female,,12-18-2010,Hr,-1,,Yes
+25,bob,49.0,Fmale,109114.31,10-06-2012,Finance,6,,Yes
+26,Bob,37.0,Fmale,72770.11,,it,5,,No
+27,charly,36.0,FEMALE,119296.48,04-06-2014,HR,11,3.0,No
+28,charly,24.0,Mle,27379.66,09-24-2011,Hr,9,,No
+29,charly,28.0,Male,75385.43,2014-01-17,Human Resources,6,,Yes
+30,bob,42.0,Mle,116930.25,,Finance,11,7.0,No
+31,alice,30.0,Male,72309.78,27/12/2014,it,8,,Yes
+32,Bob,39.0,male,,2011-02-23,Human Resources,2,,Yes
+33,alice,25.0,Fmale,82939.86,,finance,12,,Yes
+34,bob,46.0,Fmale,895748.7,03-31-2016,finance,13,,Yes
+35,Charlie,35.0,Female,65454.11,2011-02-28,finance,6,,No
+36,ALICE,120.0,male,82755.81,,Human Resources,10,,Yes
+37,ALICE,47.0,Fmale,78431.43,09-11-2016,IT,13,6.0,No
+38,Alice,23.0,Male,110115.8,08/09/2019,IT,1,6.0,Yes
+39,ALICE,41.0,FEMALE,24544.64,,it,10,5.0,No
+40,ALICE,49.0,Male,48096.32,2018-09-27,Human Resources,5,,No
+41,Bob,28.0,Fmale,115041.15,2016-04-10,IT,12,2.0,No
+42,charly,29.0,Fmale,109026.38,11-26-2011,Human Resources,14,8.0,Yes
+43,alice,56.0,Male,65565.68,23/07/2011,Hr,10,8.0,No
+44,Charlie,35.0,FEMALE,82013.26,2015-07-13,IT,14,,Yes
+45,Charlie,-5.0,male,47738.12,,Human Resources,2,,Yes
+46,Bob,57.0,Fmale,38812.12,21/09/2014,finance,12,5.0,No
+47,Bob,25.0,Female,66369.84,12/11/2010,Finance,6,2.0,Yes
+48,ALICE,23.0,Male,55335.22,10-07-2012,it,11,,Yes
+49,Charlie,27.0,Male,78365.61,08-29-2016,Finance,1,6.0,Yes
+50,Alice,25.0,Female,27773.46,2011-03-15,IT,3,9.0,Yes
+51,Alice,50.0,Male,117439.48,09/06/2014,Finance,5,1.0,Yes
+52,alice,,Female,118621.07,06/04/2014,HR,4,,No
+53,Alice,47.0,Female,89816.17,10-30-2014,HR,18,,Yes
+54,Charlie,55.0,Female,73609.64,12/07/2011,Finance,-1,8.0,Yes
+55,ALICE,120.0,FEMALE,50952.76,2017-10-18,finance,8,6.0,Yes
+56,Charlie,57.0,male,101379.5,29/12/2011,it,11,,Yes
+57,bob,35.0,male,88473.12,04-08-2013,it,4,8.0,No
+58,Charlie,52.0,Mle,36261.69,07-05-2015,Human Resources,1,,Yes
+59,ALICE,36.0,FEMALE,111092.72,27/08/2013,Finance,11,1.0,No
+60,Alice,29.0,Mle,1022537.2,24/10/2018,finance,6,9.0,No
+61,charly,120.0,Fmale,114979.99,2016-04-28,Finance,8,,No
+62,alice,44.0,male,92571.95,2016-02-13,Finance,3,,Yes
+63,bob,42.0,male,81341.52,2016-03-03,Human Resources,6,,Yes
+64,Alice,37.0,male,61824.3,03-06-2015,Human Resources,2,1.0,Yes
+65,alice,39.0,Male,113272.85,12/12/2018,finance,7,10.0,No
+66,Alice,45.0,Mle,106606.39,11/10/2010,HR,8,,No
+67,bob,47.0,FEMALE,24521.87,07-25-2011,IT,6,,Yes
+68,Charlie,46.0,Mle,22636.7,10-31-2012,HR,6,1.0,No
+69,ALICE,50.0,Fmale,57646.34,30/09/2014,Human Resources,5,2.0,No
+70,charly,36.0,male,101055.33,,Human Resources,8,,No
+71,bob,22.0,FEMALE,118727.61,05-17-2015,finance,1,1.0,No
+72,ALICE,46.0,Mle,35041.69,09-07-2015,Human Resources,10,9.0,No
+73,Charlie,28.0,male,79413.07,31/05/2010,it,4,1.0,No
+74,bob,30.0,male,580890.8999999999,02-10-2019,Human Resources,14,4.0,No
+75,Bob,,FEMALE,116991.44,2010-12-15,Human Resources,4,10.0,No
+76,charly,22.0,Fmale,104211.89,05-17-2017,finance,3,,Yes
+77,Alice,120.0,Female,1038328.7,04-04-2017,finance,3,7.0,Yes
+78,Alice,45.0,FEMALE,66869.32,,finance,4,2.0,No
+79,charly,32.0,Female,61481.95,08-06-2017,Human Resources,11,6.0,No
+80,Bob,38.0,Fmale,47340.71,10/06/2018,Hr,1,7.0,No
+81,ALICE,29.0,Male,25637.55,2014-10-30,Hr,14,,No
+82,Charlie,56.0,FEMALE,106472.24,,Finance,-1,,No
+83,Alice,56.0,Female,101290.1,09-23-2015,it,11,,No
+84,ALICE,54.0,Fmale,119971.77,07-05-2016,Hr,2,,Yes
+85,Bob,26.0,Mle,119663.68,31/12/2014,HR,9,,Yes
+86,ALICE,49.0,male,75543.17,08-30-2018,it,10,7.0,No
+87,Alice,28.0,Male,96898.74,2015-08-12,it,2,1.0,Yes
+88,alice,30.0,FEMALE,114476.57,11/04/2010,it,5,8.0,Yes
+89,Charlie,29.0,Female,104964.74,2014-08-31,it,9,3.0,No
+90,alice,33.0,Mle,44734.81,2018-03-10,Finance,9,,Yes
+91,charly,55.0,Female,65054.41,06/11/2013,IT,8,,No
+92,ALICE,54.0,Fmale,32915.94,05/11/2015,finance,1,,Yes
+93,Charlie,44.0,FEMALE,115405.1,04/02/2011,Human Resources,1,,Yes
+94,Bob,45.0,Fmale,80617.46,28/01/2015,finance,9,7.0,No
+95,Charlie,56.0,Female,42864.28,,Hr,13,9.0,Yes
+96,Charlie,43.0,FEMALE,87170.07,,finance,11,,No
+97,Bob,48.0,Female,81812.82,03/04/2010,HR,8,,Yes
+98,charly,56.0,male,55816.27,2017-08-05,finance,10,8.0,Yes
+99,Charlie,22.0,FEMALE,31355.76,2018-04-22,IT,9,,Yes
+100,charly,56.0,FEMALE,87157.32,2016-03-10,Human Resources,7,4.0,No
+101,charly,35.0,Male,72030.77,13/10/2014,Human Resources,3,,No
+102,charly,24.0,male,97231.84,07-18-2014,IT,3,4.0,Yes
+103,Alice,22.0,FEMALE,72016.35,03-08-2017,IT,2,4.0,Yes
+104,bob,26.0,Mle,105218.15,04-30-2010,IT,5,,No
+105,charly,47.0,Female,75190.68,19/03/2012,finance,12,,No
+106,Bob,35.0,Mle,76093.8,2014-05-12,HR,12,6.0,Yes
+107,bob,48.0,Female,107665.36,22/04/2012,Finance,3,,Yes
+108,charly,30.0,Fmale,60348.29,2019-01-26,finance,14,,No
+109,Bob,36.0,Female,33401.52,12-19-2018,Finance,6,,No
+110,Bob,,Male,22878.27,2013-08-28,it,2,,Yes
+111,alice,47.0,Fmale,95513.73,12-10-2012,Hr,12,,No
+112,alice,34.0,FEMALE,82030.96,12-02-2015,Human Resources,3,6.0,Yes
+113,Charlie,53.0,Female,90407.98,05-11-2014,finance,5,,Yes
+114,charly,,Male,41296.42,13/04/2011,finance,12,,No
+115,charly,53.0,Mle,33637.15,02-19-2015,Hr,11,,No
+116,bob,25.0,Fmale,21454.47,07-22-2017,finance,11,10.0,Yes
+117,Bob,51.0,Fmale,55058.76,11-21-2016,Finance,1,,No
+118,charly,44.0,Male,78991.77,,finance,13,7.0,Yes
+119,Charlie,36.0,Mle,59224.4,2011-04-28,it,1,,No
+120,ALICE,50.0,Fmale,63747.49,20/01/2012,IT,10,8.0,Yes
+121,ALICE,57.0,FEMALE,110415.87,24/09/2015,finance,9,,No
+122,ALICE,34.0,Female,54825.55,07-19-2011,Human Resources,7,5.0,Yes
+123,Alice,53.0,male,71398.95,31/01/2012,Finance,1,7.0,Yes
+124,Bob,28.0,Mle,98365.3,10-11-2017,Human Resources,12,,No
+125,ALICE,43.0,Female,59654.28,12-11-2011,it,14,,No
+126,Alice,49.0,male,82208.67,2013-03-29,Hr,8,,No
+127,ALICE,23.0,Fmale,106236.37,11/06/2019,it,3,2.0,No
+128,Charlie,27.0,male,114952.06,16/09/2019,finance,8,,Yes
+129,alice,49.0,Mle,34707.35,2015-06-08,Finance,5,6.0,Yes
+130,Charlie,49.0,Female,112658.76,04-22-2014,Hr,1,,Yes
+131,Alice,41.0,Fmale,69211.63,21/07/2015,Human Resources,7,8.0,No
+132,Bob,51.0,Fmale,45824.44,08-30-2014,HR,5,,Yes
+133,bob,32.0,Fmale,65913.58,2015-06-25,IT,6,,No
+134,charly,49.0,Fmale,118003.26,,Hr,6,10.0,Yes
+135,Charlie,46.0,male,69261.81,,finance,8,3.0,No
+136,Bob,54.0,Fmale,52875.16,2013-04-11,Human Resources,17,,Yes
+137,charly,22.0,Male,83340.09,12/01/2016,finance,11,,No
+138,alice,48.0,Fmale,44014.56,02-17-2015,it,11,,Yes
+139,alice,34.0,Fmale,27586.33,04/08/2018,Finance,10,7.0,Yes
+140,charly,24.0,Male,32887.97,04-09-2011,it,9,,Yes
+141,alice,27.0,Female,32804.58,09-10-2018,Hr,13,5.0,No
+142,Bob,29.0,FEMALE,35190.27,02-11-2014,finance,10,10.0,No
+143,Charlie,48.0,Male,33882.72,06-20-2010,Human Resources,10,,Yes
+144,Bob,30.0,Mle,84087.47,14/06/2012,finance,7,4.0,Yes
+145,Bob,54.0,Female,38188.01,04-23-2019,HR,1,5.0,No
+146,charly,45.0,Fmale,545667.3,2013-05-04,Hr,7,4.0,No
+147,bob,36.0,male,109678.84,2013-11-28,Human Resources,-1,,No
+148,bob,53.0,Male,67396.16,2011-04-26,Hr,14,8.0,Yes
+149,Charlie,53.0,Female,86755.77,04-10-2018,finance,5,2.0,Yes
+150,charly,45.0,Female,37231.99,08-28-2019,it,7,1.0,No
+151,bob,33.0,Fmale,39228.9,2014-10-20,Human Resources,9,3.0,Yes
+152,alice,23.0,FEMALE,24086.86,2018-10-20,IT,3,,No
+153,bob,24.0,male,36893.51,2019-01-13,it,8,4.0,Yes
+154,alice,38.0,male,47859.03,21/12/2015,Human Resources,2,10.0,No
+155,Charlie,23.0,male,37701.05,21/11/2011,Human Resources,11,5.0,No
+156,Bob,23.0,Mle,28870.25,13/04/2013,Human Resources,7,2.0,Yes
+157,Bob,49.0,Female,32063.59,08-16-2019,Finance,13,,No
+158,bob,44.0,Mle,66077.88,2017-08-14,Human Resources,2,2.0,No
+159,alice,53.0,Mle,40633.37,31/05/2018,IT,14,2.0,Yes
+160,Alice,54.0,Female,56426.99,02-09-2013,it,4,,Yes
+161,ALICE,22.0,male,,2019-09-18,HR,7,,No
+162,Alice,40.0,Female,70341.73,23/12/2017,IT,3,,Yes
+163,ALICE,,FEMALE,89039.48,07-16-2018,HR,2,,No
+164,Alice,47.0,Female,23931.21,08-06-2011,it,11,,No
+165,Bob,53.0,Fmale,99941.04,15/01/2017,finance,-1,,Yes
+166,charly,27.0,Female,82790.04,11-06-2010,Finance,7,10.0,Yes
+167,Bob,-5.0,Male,28175.9,2018-08-16,Finance,1,,Yes
+168,ALICE,25.0,FEMALE,107357.86,30/05/2018,Finance,14,,Yes
+169,charly,32.0,Male,112087.24,03/11/2019,HR,8,2.0,No
+170,alice,-5.0,male,26107.8,23/06/2015,IT,3,8.0,No
+171,bob,45.0,male,47687.76,09-30-2019,Hr,12,5.0,No
+172,Alice,26.0,Fmale,100620.13,,Finance,12,,Yes
+173,alice,55.0,Fmale,94825.97,02-13-2017,HR,13,,Yes
+174,alice,-5.0,Fmale,38452.1,2019-07-15,it,2,10.0,No
+175,bob,43.0,FEMALE,409349.3,2014-06-18,finance,3,,No
+176,alice,32.0,Mle,57047.21,2019-04-02,IT,5,,No
+177,bob,37.0,Female,68452.3,15/08/2013,Finance,11,7.0,No
+178,Charlie,54.0,Male,81825.48,2016-06-25,Human Resources,8,,Yes
+179,bob,30.0,FEMALE,56891.36,11/06/2015,IT,10,2.0,No
+180,ALICE,27.0,Male,66253.47,2018-07-20,HR,7,,No
+181,Alice,37.0,Female,94747.09,,it,11,,Yes
+182,charly,50.0,Mle,23668.32,21/05/2019,it,7,5.0,No
+183,charly,24.0,Male,45243.69,,Hr,8,6.0,Yes
+184,Alice,41.0,FEMALE,91334.96,10/10/2011,Hr,-1,9.0,No
+185,charly,57.0,Female,109520.68,2014-10-19,Hr,4,,No
+186,bob,40.0,Fmale,71167.74,06-25-2011,Human Resources,13,8.0,Yes
+187,ALICE,47.0,Fmale,73211.35,22/10/2019,IT,6,,No
+188,Charlie,24.0,Fmale,30717.2,,Finance,9,,Yes
+189,ALICE,40.0,Female,64741.24,04/12/2010,IT,13,,Yes
+190,charly,41.0,Mle,73261.73,2017-04-11,Hr,2,2.0,Yes
+191,Charlie,53.0,FEMALE,44247.05,,Human Resources,1,,No
+192,Alice,28.0,Fmale,46924.32,02-21-2018,it,13,6.0,Yes
+193,Charlie,54.0,Female,57728.42,10-25-2014,finance,10,,Yes
+194,alice,39.0,Male,22007.12,,Hr,-1,,Yes
+195,Bob,22.0,Fmale,52207.92,,it,14,,Yes
+196,alice,32.0,male,41144.8,2010-11-16,HR,2,,Yes
+197,Alice,49.0,FEMALE,52749.74,10-29-2015,IT,7,3.0,Yes
+198,charly,46.0,Male,31976.21,02-03-2010,Human Resources,3,,No
+199,charly,-5.0,Mle,109052.73,09/05/2011,finance,10,,Yes
+200,Charlie,52.0,Mle,79359.25,2015-05-11,Hr,2,1.0,No
+201,bob,51.0,Female,87910.23,01-01-2011,Human Resources,14,,Yes
+202,ALICE,-5.0,Mle,98917.12,27/02/2011,finance,12,,No
+203,Bob,28.0,male,69844.22,2013-05-10,HR,13,,No
+204,bob,37.0,Fmale,28692.03,2019-02-14,HR,2,,No
+205,Alice,47.0,Male,73710.65,2017-08-05,IT,2,,Yes
+206,ALICE,23.0,Fmale,78684.11,,Human Resources,11,,No
+207,charly,22.0,FEMALE,94543.95,11-04-2016,Hr,7,6.0,Yes
+208,Charlie,33.0,Fmale,63165.95,12-09-2013,it,14,10.0,Yes
+209,ALICE,26.0,Female,32758.03,2018-05-23,it,4,10.0,Yes
+210,charly,53.0,Fmale,48377.59,11-28-2016,Hr,13,9.0,No
+211,bob,30.0,FEMALE,56308.23,2012-06-08,Finance,14,,No
+212,bob,56.0,Male,,2011-07-28,it,1,5.0,Yes
+213,Bob,120.0,male,845917.2,22/04/2014,Hr,13,,Yes
+214,Bob,37.0,Male,77077.83,2013-07-12,IT,14,,No
+215,Charlie,22.0,Male,55609.67,2017-03-25,it,5,1.0,Yes
+216,ALICE,41.0,Female,118651.52,09-27-2016,it,12,9.0,No
+217,Bob,45.0,FEMALE,80577.48,03-13-2013,it,9,6.0,Yes
+218,bob,54.0,Male,,,HR,8,,Yes
+219,ALICE,,Male,43722.68,28/10/2019,Hr,12,9.0,No
+220,bob,32.0,male,30178.25,10-21-2016,Finance,9,5.0,Yes
+221,Alice,29.0,Mle,35285.91,24/05/2014,IT,10,,No
+222,bob,57.0,male,44595.77,2018-10-16,finance,-1,,Yes
+223,Charlie,41.0,FEMALE,36068.14,2011-04-07,IT,4,1.0,No
+224,alice,56.0,FEMALE,38656.7,2016-08-29,IT,5,,Yes
+225,Alice,46.0,Female,48509.52,19/02/2010,IT,1,,Yes
+226,Alice,56.0,Fmale,37337.36,25/06/2011,IT,14,,No
+227,Charlie,46.0,Fmale,109676.54,17/05/2016,IT,1,,No
+228,ALICE,50.0,Fmale,28023.37,2017-08-29,HR,-1,4.0,No
+229,ALICE,39.0,Mle,72451.14,2018-08-22,HR,13,,Yes
+230,Charlie,39.0,FEMALE,,,Finance,14,2.0,Yes
+231,Bob,23.0,Mle,61039.68,,Hr,8,9.0,No
+232,Alice,56.0,Fmale,118237.86,2010-06-13,finance,14,5.0,No
+233,Bob,37.0,Fmale,31203.89,06-19-2014,Human Resources,2,4.0,Yes
+234,bob,57.0,male,59785.56,12-28-2017,HR,4,,No
+235,Alice,54.0,FEMALE,116947.04,10-01-2014,Human Resources,17,,Yes
+236,Alice,25.0,Fmale,106550.71,03-08-2017,it,14,7.0,No
+237,charly,54.0,Male,101707.21,18/09/2011,it,5,,No
+238,alice,35.0,FEMALE,45790.28,,Finance,9,,Yes
+239,ALICE,42.0,Mle,37088.76,,Hr,15,,Yes
+240,Alice,41.0,FEMALE,,2019-01-23,HR,1,,Yes
+241,ALICE,29.0,Female,86864.32,05-20-2014,finance,5,,No
+242,bob,28.0,Male,112937.6,05-12-2019,HR,14,,Yes
+243,ALICE,24.0,Fmale,75676.29,28/09/2010,finance,9,,Yes
+244,Bob,38.0,Female,77161.27,2018-03-09,finance,1,3.0,Yes
+245,Bob,54.0,male,47997.91,,Hr,9,,No
+246,charly,33.0,FEMALE,96949.29,,Hr,8,4.0,No
+247,alice,43.0,FEMALE,,02-01-2015,finance,4,,No
+248,bob,43.0,male,38704.37,06-20-2013,Human Resources,12,2.0,No
+249,Bob,-5.0,Female,52367.92,2018-04-22,Human Resources,11,8.0,Yes
+250,Charlie,29.0,Male,62543.64,2017-12-09,Hr,10,,Yes
+251,bob,120.0,Fmale,70761.04,03/11/2011,HR,4,,No
+252,ALICE,-5.0,Female,44240.97,11-13-2015,IT,-1,,No
+253,bob,55.0,Mle,31483.68,31/01/2018,Finance,10,,No
+254,alice,42.0,Fmale,81062.0,06-04-2011,Finance,-1,,No
+255,Bob,51.0,Female,48863.06,01-05-2013,Human Resources,7,8.0,Yes
+256,bob,54.0,Male,78123.82,2018-08-26,Hr,8,,No
+257,ALICE,49.0,FEMALE,35436.27,25/10/2014,HR,14,,Yes
+258,charly,54.0,Female,68114.01,12-13-2012,it,8,,No
+259,charly,26.0,male,73258.94,2017-01-14,HR,11,4.0,No
+260,Bob,40.0,Male,25182.35,24/09/2015,Human Resources,14,7.0,Yes
+261,charly,25.0,FEMALE,53660.43,,Human Resources,13,,No
+262,Charlie,56.0,Male,33441.47,15/11/2011,IT,1,,Yes
+263,alice,38.0,Fmale,26337.5,2018-09-03,finance,9,,Yes
+264,charly,49.0,male,118996.02,07-24-2017,Finance,7,7.0,No
+265,charly,51.0,Fmale,52235.38,04-23-2018,Finance,4,8.0,No
+266,Charlie,50.0,Fmale,100987.44,,Finance,4,2.0,Yes
+267,alice,27.0,Mle,45464.07,2010-02-20,Human Resources,11,,Yes
+268,bob,56.0,Male,,,IT,8,1.0,No
+269,alice,45.0,Male,88150.27,2011-09-07,finance,19,,Yes
+270,Alice,50.0,Female,96022.79,2019-08-14,Hr,13,,No
+271,Bob,-5.0,male,795638.7,01-03-2018,Human Resources,6,,Yes
+272,Bob,56.0,male,67157.62,08/07/2012,IT,5,,Yes
+273,Alice,54.0,Mle,61184.09,29/01/2018,Human Resources,3,,No
+274,Charlie,42.0,male,54886.83,11-16-2010,it,13,,No
+275,Alice,53.0,Male,112952.91,08-19-2015,Hr,14,,No
+276,bob,120.0,Mle,,2012-01-05,Hr,10,,No
+277,bob,54.0,male,103061.94,08/07/2010,it,10,,Yes
+278,Bob,24.0,Mle,1165026.9,,IT,2,,Yes
+279,bob,39.0,male,32429.72,02/03/2013,HR,9,10.0,Yes
+280,Bob,46.0,male,93086.75,15/03/2016,Hr,10,2.0,Yes
+281,Alice,52.0,Female,113834.05,,Hr,9,2.0,Yes
+282,Alice,24.0,male,38123.31,28/04/2016,finance,1,1.0,No
+283,charly,45.0,Mle,26649.63,20/09/2012,Hr,10,10.0,Yes
+284,charly,,Male,94112.06,2015-07-14,Hr,3,,No
+285,Alice,-5.0,Female,77447.31,2016-02-17,finance,8,8.0,Yes
+286,Bob,44.0,male,104182.88,2014-08-07,HR,6,1.0,Yes
+287,Alice,23.0,male,33977.24,11-19-2013,Finance,5,8.0,No
+288,Alice,48.0,Mle,99526.73,2019-11-03,Finance,5,,Yes
+289,ALICE,23.0,Female,,01-06-2010,Hr,6,4.0,Yes
+290,Charlie,47.0,male,40162.73,04-12-2018,HR,7,1.0,Yes
+291,Alice,38.0,Male,,04-20-2012,Human Resources,1,1.0,No
+292,bob,,Fmale,36365.59,16/09/2014,finance,9,,Yes
+293,Bob,54.0,Male,36426.58,08-07-2011,finance,3,5.0,Yes
+294,Charlie,30.0,male,101457.47,2010-06-29,it,-1,5.0,No
+295,charly,50.0,Male,86519.72,30/10/2015,HR,10,,No
+296,alice,47.0,Female,72306.54,06/03/2014,IT,1,10.0,No
+297,Bob,56.0,male,55883.05,12-14-2010,finance,13,2.0,No
+298,bob,46.0,Mle,107720.05,,Human Resources,11,,No
+299,Bob,45.0,Female,59244.51,13/03/2019,it,10,6.0,No
+300,charly,34.0,Male,1016599.4,,Finance,3,9.0,Yes
+301,bob,28.0,male,639134.9,11-17-2014,Finance,2,,Yes
+302,bob,57.0,Female,57694.44,27/08/2012,HR,2,,Yes
+303,alice,41.0,Male,66267.98,14/07/2013,Finance,14,9.0,Yes
+304,Bob,22.0,male,50137.79,01/04/2018,HR,1,9.0,Yes
+305,ALICE,29.0,Fmale,94760.94,2013-01-18,finance,8,,Yes
+306,alice,37.0,FEMALE,70272.04,,HR,3,,No
+307,ALICE,35.0,Mle,43221.27,09-30-2018,finance,3,4.0,Yes
+308,alice,33.0,Male,109957.46,2011-03-09,it,6,2.0,Yes
+309,Bob,44.0,Fmale,58389.12,10/07/2013,HR,13,6.0,Yes
+310,Alice,36.0,Male,74355.29,2014-01-07,HR,8,4.0,Yes
+311,Alice,49.0,FEMALE,110647.21,13/03/2015,finance,13,6.0,No
+312,charly,55.0,FEMALE,82423.8,2011-01-06,HR,9,,Yes
+313,alice,23.0,Female,31689.8,05-31-2013,IT,9,,No
+314,Charlie,53.0,Mle,113983.21,2010-06-15,IT,4,,Yes
+315,alice,44.0,Mle,82770.81,2013-09-04,IT,14,,No
+316,alice,43.0,Male,53490.56,,HR,5,,No
+317,alice,46.0,FEMALE,339272.1,28/12/2013,Finance,1,,Yes
+318,ALICE,43.0,Mle,99402.52,05/08/2017,Human Resources,11,3.0,No
+319,charly,43.0,male,82007.28,2011-12-14,IT,9,1.0,No
+320,Alice,27.0,Mle,733461.1,02/08/2019,finance,8,,No
+321,charly,36.0,Male,109389.26,2016-03-03,Hr,3,,Yes
+322,charly,54.0,Fmale,98859.72,,Hr,11,,Yes
+323,charly,27.0,Fmale,351674.89999999997,2018-11-26,finance,12,,Yes
+324,Alice,26.0,Mle,51172.21,2010-09-10,finance,13,,Yes
+325,Alice,25.0,Female,44848.91,28/03/2019,finance,8,1.0,Yes
+326,alice,27.0,FEMALE,94394.63,01-25-2017,HR,3,10.0,No
+327,charly,53.0,Fmale,23353.24,,Human Resources,9,,Yes
+328,Charlie,51.0,Male,,2019-02-12,IT,2,,No
+329,ALICE,56.0,Male,76988.97,,finance,12,,No
+330,ALICE,37.0,FEMALE,96245.87,,HR,10,,Yes
+331,Alice,34.0,FEMALE,107676.56,2014-12-22,finance,9,,Yes
+332,Bob,51.0,FEMALE,54208.17,,Finance,8,1.0,Yes
+333,Bob,40.0,Fmale,102125.73,27/01/2019,Human Resources,9,,Yes
+334,Bob,-5.0,Male,31063.17,2015-03-04,Finance,5,3.0,Yes
+335,bob,40.0,FEMALE,104645.23,08/06/2016,Finance,10,6.0,No
+336,alice,-5.0,Fmale,32748.87,06/06/2014,finance,11,10.0,No
+337,Bob,45.0,FEMALE,59728.73,,Hr,2,,No
+338,alice,47.0,Male,99729.54,09/12/2011,IT,8,,No
+339,Bob,44.0,Male,34991.74,06/02/2012,it,12,,Yes
+340,Charlie,30.0,Female,42925.14,2019-11-28,HR,6,2.0,No
+341,alice,,Mle,92225.26,,Finance,8,,No
+342,Bob,22.0,male,92003.65,10-03-2012,finance,11,,Yes
+343,ALICE,22.0,Male,84114.76,08-15-2014,Finance,5,,No
+344,Alice,55.0,male,,26/12/2010,HR,10,10.0,No
+345,alice,53.0,Female,89394.84,2014-09-14,Human Resources,2,,No
+346,ALICE,46.0,Mle,74272.44,12-10-2018,HR,6,,Yes
+347,ALICE,22.0,Fmale,45179.91,12-30-2018,it,5,6.0,Yes
+348,ALICE,37.0,Mle,54569.6,04-16-2014,HR,12,5.0,No
+349,bob,26.0,Mle,38159.77,09/02/2016,IT,-1,,No
+350,Alice,43.0,Fmale,110845.06,05-05-2016,Hr,13,9.0,Yes
+351,Alice,50.0,Female,78339.18,2013-01-12,Finance,12,,Yes
+352,charly,24.0,FEMALE,60085.14,,Hr,5,,No
+353,bob,33.0,Mle,66200.58,01/05/2010,it,13,,Yes
+354,ALICE,47.0,Mle,114728.33,,Human Resources,1,4.0,No
+355,Alice,37.0,Female,35335.14,09/12/2015,it,17,7.0,Yes
+356,Alice,43.0,FEMALE,78622.98,2012-08-11,Finance,8,,Yes
+357,ALICE,50.0,Mle,70588.87,2017-05-14,Hr,13,,No
+358,ALICE,35.0,Mle,81145.42,02-26-2019,Human Resources,14,5.0,No
+359,Bob,49.0,FEMALE,21811.02,,finance,13,,No
+360,Bob,26.0,Male,107212.39,06-17-2012,IT,3,7.0,No
+361,alice,51.0,Fmale,113211.83,11/12/2018,Human Resources,10,,No
+362,alice,24.0,Male,76513.32,2019-05-31,Hr,3,9.0,No
+363,alice,33.0,Fmale,89665.08,23/08/2016,HR,-1,,Yes
+364,Bob,37.0,Fmale,112249.94,28/10/2017,Finance,2,,No
+365,ALICE,47.0,Mle,90723.86,04-26-2010,IT,8,,No
+366,alice,120.0,Fmale,35253.9,05-14-2016,Hr,11,,Yes
+367,Alice,42.0,male,77628.84,11/02/2012,finance,13,6.0,Yes
+368,Bob,57.0,FEMALE,80671.5,21/12/2011,IT,13,3.0,No
+369,alice,54.0,FEMALE,62413.07,,Human Resources,1,2.0,No
+370,Alice,51.0,male,93644.42,,Hr,6,4.0,Yes
+371,alice,44.0,FEMALE,113436.7,03-23-2010,HR,8,,Yes
+372,Charlie,31.0,Female,112556.85,09-20-2013,HR,3,4.0,Yes
+373,ALICE,26.0,FEMALE,65083.94,19/06/2011,finance,8,,Yes
+374,ALICE,57.0,FEMALE,31323.8,31/12/2018,HR,12,,No
+375,alice,55.0,FEMALE,118484.12,,HR,1,,No
+376,Charlie,52.0,Fmale,103889.81,2017-11-26,it,11,,No
+377,alice,31.0,Male,32466.27,06-30-2019,Finance,11,2.0,No
+378,charly,40.0,Female,112084.19,25/10/2010,finance,9,,Yes
+379,charly,53.0,FEMALE,106989.64,05/06/2017,IT,13,1.0,Yes
+380,ALICE,22.0,Female,71883.81,10/10/2013,Hr,11,4.0,No
+381,bob,,Fmale,79127.54,10-08-2011,HR,13,10.0,Yes
+382,charly,25.0,Female,59900.27,11-18-2018,it,9,9.0,No
+383,charly,37.0,Female,25476.16,13/04/2017,Finance,5,7.0,Yes
+384,alice,45.0,male,53519.72,04-20-2016,HR,10,10.0,No
+385,Bob,37.0,Fmale,100285.34,18/11/2016,finance,4,,No
+386,Bob,23.0,FEMALE,20463.2,2016-08-09,finance,11,,Yes
+387,Charlie,49.0,Male,53349.92,03-26-2018,HR,6,8.0,Yes
+388,Bob,53.0,Male,59816.87,12-29-2011,Human Resources,12,,Yes
+389,Alice,48.0,Male,737395.6,,finance,7,10.0,Yes
+390,bob,41.0,Male,111985.56,04/06/2016,Hr,5,10.0,No
+391,charly,45.0,FEMALE,54634.6,08-24-2018,IT,11,8.0,No
+392,bob,33.0,Male,54695.32,,Human Resources,13,4.0,Yes
+393,Alice,56.0,Fmale,93750.12,01-26-2019,Human Resources,-1,4.0,No
+394,charly,54.0,Fmale,65221.79,2016-05-05,IT,7,,Yes
+395,Charlie,54.0,Female,,31/07/2011,HR,10,6.0,No
+396,Alice,33.0,male,42460.48,01/09/2012,HR,10,,No
+397,Alice,,Mle,65243.95,11-19-2011,it,11,,Yes
+398,bob,22.0,Male,34085.7,12-30-2010,Hr,5,,Yes
+399,alice,54.0,Mle,37638.7,07/03/2018,it,14,,No
+400,bob,31.0,Mle,69836.78,2012-12-22,HR,7,,Yes
+401,ALICE,50.0,Mle,61892.54,05/10/2010,it,-1,,Yes
+402,bob,34.0,Female,111484.59,03-19-2011,Human Resources,4,6.0,Yes
+403,Bob,33.0,Fmale,56239.39,,Human Resources,2,,Yes
+404,Alice,52.0,Male,78058.84,20/03/2018,it,14,5.0,Yes
+405,bob,,FEMALE,83226.43,03/12/2019,finance,13,6.0,No
+406,Alice,56.0,Female,21309.45,01/04/2014,Human Resources,13,9.0,No
+407,ALICE,44.0,Fmale,86353.74,20/02/2011,IT,12,,No
+408,Bob,38.0,FEMALE,37803.6,06-25-2016,finance,7,,No
+409,Alice,47.0,Fmale,116107.03,2012-07-12,HR,2,10.0,No
+410,bob,29.0,Male,34866.27,2018-12-18,HR,13,,Yes
+411,Alice,50.0,Female,61462.41,29/07/2013,it,14,10.0,Yes
+412,charly,47.0,Mle,28534.97,31/10/2010,it,11,9.0,Yes
+413,ALICE,120.0,Female,119687.43,2014-03-18,HR,-1,,Yes
+414,Bob,47.0,Female,70219.5,2016-02-19,HR,9,,Yes
+415,alice,55.0,Male,79538.5,18/11/2016,it,1,8.0,No
+416,Alice,28.0,Mle,26707.65,11-02-2014,Hr,8,1.0,Yes
+417,bob,25.0,Mle,94996.05,24/12/2019,finance,2,10.0,No
+418,Bob,32.0,male,40990.56,19/02/2011,finance,12,,No
+419,bob,50.0,male,109805.43,18/02/2012,Hr,8,,No
+420,bob,57.0,Fmale,40513.96,02-05-2018,Human Resources,13,2.0,Yes
+421,Alice,46.0,FEMALE,39068.77,29/05/2017,Human Resources,3,8.0,No
+422,bob,42.0,male,23654.97,2011-01-28,IT,6,3.0,Yes
+423,Alice,55.0,Male,67206.69,01/03/2016,Finance,3,,Yes
+424,alice,31.0,Female,76484.11,2014-01-17,Human Resources,14,7.0,No
+425,charly,30.0,Mle,26570.86,04-21-2013,finance,-1,10.0,No
+426,bob,45.0,Female,97552.76,2015-05-22,HR,10,,No
+427,bob,56.0,Male,65328.88,,Human Resources,9,,No
+428,bob,56.0,Female,72439.03,27/02/2017,it,2,,Yes
+429,Charlie,57.0,Mle,64076.27,2015-04-24,Human Resources,12,,Yes
+430,Charlie,39.0,male,60076.31,17/06/2014,Hr,12,10.0,Yes
+431,Bob,53.0,FEMALE,75964.03,31/05/2017,HR,14,1.0,No
+432,charly,45.0,Mle,35524.02,,IT,5,7.0,Yes
+433,charly,44.0,Mle,38192.81,28/01/2012,IT,13,,Yes
+434,Charlie,53.0,Mle,106178.56,2014-02-22,IT,6,,Yes
+435,Bob,33.0,Fmale,114611.55,14/12/2012,Human Resources,4,,Yes
+436,Charlie,34.0,Fmale,57330.93,15/07/2012,it,4,3.0,Yes
+437,alice,44.0,Mle,47074.47,09-12-2011,IT,4,,No
+438,Bob,46.0,Male,84399.95,12-18-2010,finance,2,1.0,Yes
+439,charly,56.0,Mle,60873.42,27/01/2016,it,3,7.0,Yes
+440,charly,51.0,Fmale,22538.64,2016-08-12,IT,11,5.0,Yes
+441,Charlie,38.0,Fmale,35615.26,06/06/2019,it,1,1.0,No
+442,alice,41.0,Female,915972.2,09-11-2014,IT,12,,No
+443,Charlie,46.0,Male,85892.39,04-29-2015,finance,6,,Yes
+444,ALICE,43.0,male,22709.6,05/05/2015,it,1,3.0,Yes
+445,Alice,34.0,Female,42197.22,,Hr,10,7.0,Yes
+446,Alice,40.0,Fmale,43107.48,2018-01-04,HR,6,,No
+447,alice,57.0,Female,,10-18-2015,Hr,1,9.0,Yes
+448,bob,33.0,Female,,2016-12-15,finance,6,,Yes
+449,bob,40.0,Female,87189.27,29/06/2018,finance,10,9.0,No
+450,Alice,31.0,Male,21971.05,2011-11-16,HR,8,2.0,Yes
+451,Alice,30.0,male,304108.6,2011-06-01,it,11,3.0,No
+452,bob,28.0,male,99991.61,30/08/2017,Hr,2,,No
+453,Bob,49.0,Mle,37854.47,03-24-2019,HR,2,5.0,Yes
+454,bob,35.0,Fmale,85274.61,03/09/2016,IT,14,,Yes
+455,Charlie,52.0,FEMALE,43818.28,2018-02-26,Finance,13,3.0,No
+456,Bob,40.0,Male,29944.14,,IT,12,10.0,No
+457,Charlie,37.0,male,44317.22,11/03/2016,it,4,6.0,No
+458,Alice,26.0,Fmale,92226.69,30/10/2015,Finance,11,,No
+459,Bob,56.0,Fmale,1055696.5,02-20-2010,finance,3,9.0,Yes
+460,Charlie,33.0,Male,103021.99,11/11/2015,IT,4,,No
+461,Charlie,46.0,Male,597183.5,2011-09-05,Hr,13,7.0,Yes
+462,Bob,42.0,Fmale,86808.51,2016-07-14,Finance,12,8.0,No
+463,alice,57.0,Mle,40498.43,2016-04-23,IT,7,,No
+464,ALICE,44.0,male,49314.77,09-24-2019,it,13,4.0,Yes
+465,bob,37.0,FEMALE,1096335.8,05/11/2019,Human Resources,11,10.0,Yes
+466,charly,35.0,FEMALE,21300.19,06/05/2017,Finance,1,6.0,No
+467,Charlie,52.0,FEMALE,28550.85,2015-04-22,HR,6,,No
+468,bob,26.0,Female,40788.63,2014-07-09,it,3,7.0,No
+469,ALICE,56.0,male,22653.22,08-20-2017,finance,11,,Yes
+470,charly,44.0,Female,38143.54,10/06/2014,it,10,,Yes
+471,bob,50.0,Female,78304.16,07-21-2010,finance,-1,,Yes
+472,Alice,32.0,Fmale,62142.46,05/01/2013,Hr,14,1.0,Yes
+473,charly,39.0,Female,109267.17,,IT,2,4.0,Yes
+474,ALICE,33.0,Mle,101744.36,26/05/2013,IT,13,,No
+475,bob,30.0,Mle,54181.74,07-07-2015,HR,4,,No
+476,Charlie,31.0,Male,45942.34,2019-09-30,IT,1,8.0,No
+477,charly,38.0,Male,57969.24,05/05/2018,IT,3,,No
+478,Alice,28.0,male,79029.49,07/08/2013,HR,13,6.0,No
+479,Bob,34.0,male,46806.36,10-13-2016,HR,-1,,No
+480,Charlie,30.0,Mle,82414.89,,Human Resources,7,,Yes
+481,Alice,48.0,Male,60941.17,29/03/2019,finance,7,,No
+482,Alice,23.0,Fmale,75204.72,07-08-2018,Human Resources,13,,No
+483,charly,26.0,Male,63612.65,2019-03-17,HR,13,2.0,No
+484,bob,50.0,Female,49446.58,2011-10-14,finance,11,5.0,Yes
+485,Bob,40.0,FEMALE,114845.33,07/09/2015,it,19,,Yes
+486,Charlie,29.0,Fmale,96360.58,07-19-2019,finance,2,,No
+487,Charlie,22.0,FEMALE,34011.32,2010-04-29,Finance,14,,Yes
+488,bob,43.0,FEMALE,106846.8,2019-05-05,it,-1,,Yes
+489,Bob,38.0,Mle,68743.12,2012-10-18,finance,6,2.0,Yes
+490,charly,-5.0,FEMALE,109455.22,01-16-2014,Finance,11,3.0,Yes
+491,Charlie,46.0,FEMALE,99985.53,17/02/2014,finance,-1,6.0,No
+492,Bob,25.0,Female,625213.5,2017-02-15,Finance,1,,Yes
+493,charly,57.0,male,22246.93,17/09/2012,Hr,14,,Yes
+494,charly,27.0,Mle,46867.74,2015-01-02,finance,12,,No
+495,ALICE,52.0,Male,74163.42,04-28-2015,it,8,,No
+496,Charlie,40.0,Female,,2013-11-11,Human Resources,12,,Yes
+497,bob,48.0,FEMALE,83347.82,11-25-2012,Finance,13,7.0,No
+498,alice,120.0,Male,45788.77,06/01/2011,Finance,5,,No
+499,Charlie,47.0,Female,33935.61,,finance,5,6.0,Yes
+500,ALICE,40.0,Fmale,103493.02,,finance,19,1.0,Yes
